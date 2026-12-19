@@ -1,4 +1,4 @@
-\# Markdown-app
+\# Markdown App: заметки и граф знаний
 
 
 
