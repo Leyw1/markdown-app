@@ -1,4 +1,4 @@
-\# Markdown-app
+\# Markdown App — твой второй мозг для заметок
 
 
 
